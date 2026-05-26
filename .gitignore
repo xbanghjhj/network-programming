@@ -1,0 +1,10 @@
+build/
+dist/
+nbproject/private/
+*.class
+*.jar
+.vscode/
+.claude/
+.mcp.json
+skills-lock.json
+received_files/
